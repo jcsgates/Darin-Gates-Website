@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 507" width="380" height="507">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1612;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d0b08;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="figureGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2e2820;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1510;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:0" />
+      <stop offset="30%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#D4AF37;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4AF37;stop-opacity:0" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="40%">
+      <stop offset="0%" style="stop-color:#3a2e18;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#0d0b08;stop-opacity:0" />
+    </radialGradient>
+    <clipPath id="clip">
+      <rect width="380" height="507"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="380" height="507" fill="url(#bgGrad)"/>
+
+  <!-- Subtle warm glow behind figure -->
+  <ellipse cx="190" cy="160" rx="180" ry="180" fill="url(#glow)"/>
+
+  <!-- Subtle grid texture lines -->
+  <g stroke="#ffffff" stroke-opacity="0.018" stroke-width="1">
+    <line x1="0" y1="85" x2="380" y2="85"/>
+    <line x1="0" y1="170" x2="380" y2="170"/>
+    <line x1="0" y1="255" x2="380" y2="255"/>
+    <line x1="0" y1="340" x2="380" y2="340"/>
+    <line x1="0" y1="425" x2="380" y2="425"/>
+    <line x1="76" y1="0" x2="76" y2="507"/>
+    <line x1="152" y1="0" x2="152" y2="507"/>
+    <line x1="228" y1="0" x2="228" y2="507"/>
+    <line x1="304" y1="0" x2="304" y2="507"/>
+  </g>
+
+  <!-- Jacket / torso — wide shoulders, suit shape -->
+  <path d="M 60 507 L 60 370 Q 60 340 80 320 L 130 295 L 135 310 L 190 290 L 245 310 L 250 295 L 300 320 Q 320 340 320 370 L 320 507 Z"
+        fill="url(#figureGrad)"/>
+
+  <!-- Shirt / collar area -->
+  <path d="M 155 300 L 190 320 L 225 300 L 215 285 L 190 295 L 165 285 Z"
+        fill="#1e1a14"/>
+
+  <!-- Tie -->
+  <path d="M 190 295 L 182 298 L 178 380 L 190 395 L 202 380 L 198 298 Z"
+        fill="#2a2218" opacity="0.8"/>
+  <path d="M 190 295 L 182 298 L 184 308 L 190 305 L 196 308 L 198 298 Z"
+        fill="#3a3020"/>
+
+  <!-- Lapels -->
+  <path d="M 155 300 L 165 285 L 190 295 L 175 355 L 130 370 L 110 340 Z"
+        fill="#221e17"/>
+  <path d="M 225 300 L 215 285 L 190 295 L 205 355 L 250 370 L 270 340 Z"
+        fill="#221e17"/>
+
+  <!-- Neck -->
+  <ellipse cx="190" cy="272" rx="26" ry="30" fill="#2a2218"/>
+
+  <!-- Head — slightly tilted, professional look -->
+  <ellipse cx="190" cy="185" rx="72" ry="82" fill="#2a2218"/>
+
+  <!-- Hair — dark, side-parted professional cut -->
+  <path d="M 118 175 Q 120 110 190 108 Q 260 110 262 175 Q 255 140 240 130 Q 220 118 200 120 Q 175 118 162 128 Q 145 140 140 160 Z"
+        fill="#151210"/>
+  <!-- Hair side part detail -->
+  <path d="M 118 170 Q 125 148 138 138 Q 155 124 175 120 Q 165 130 162 148 Q 155 162 153 175 Z"
+        fill="#111009"/>
+
+  <!-- Ears -->
+  <ellipse cx="119" cy="193" rx="11" ry="14" fill="#252018"/>
+  <ellipse cx="261" cy="193" rx="11" ry="14" fill="#252018"/>
+
+  <!-- Face shadows for depth -->
+  <ellipse cx="160" cy="188" rx="20" ry="22" fill="#232018" opacity="0.3"/>
+  <ellipse cx="220" cy="188" rx="20" ry="22" fill="#232018" opacity="0.3"/>
+
+  <!-- Eyes -->
+  <ellipse cx="165" cy="185" rx="11" ry="7" fill="#151210"/>
+  <ellipse cx="215" cy="185" rx="11" ry="7" fill="#151210"/>
+  <!-- Eye shine -->
+  <circle cx="169" cy="183" r="2.5" fill="#3a3020" opacity="0.7"/>
+  <circle cx="219" cy="183" r="2.5" fill="#3a3020" opacity="0.7"/>
+
+  <!-- Eyebrows -->
+  <path d="M 153 174 Q 165 169 177 172" stroke="#1a1610" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M 203 172 Q 215 169 227 174" stroke="#1a1610" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <path d="M 190 190 Q 184 208 182 215 Q 190 218 198 215 Q 196 208 190 190 Z"
+        fill="#232018" opacity="0.6"/>
+
+  <!-- Mouth — slight composed expression -->
+  <path d="M 178 232 Q 190 238 202 232" stroke="#1a1610" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Glasses (scholarly touch) -->
+  <rect x="152" y="179" width="28" height="16" rx="5" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.55"/>
+  <rect x="200" y="179" width="28" height="16" rx="5" fill="none" stroke="#D4AF37" stroke-width="1.5" opacity="0.55"/>
+  <line x1="180" y1="187" x2="200" y2="187" stroke="#D4AF37" stroke-width="1.5" opacity="0.55"/>
+  <line x1="152" y1="187" x2="140" y2="190" stroke="#D4AF37" stroke-width="1.5" opacity="0.55"/>
+  <line x1="228" y1="187" x2="240" y2="190" stroke="#D4AF37" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- Decorative gold rule at bottom -->
+  <rect x="0" y="468" width="380" height="1" fill="url(#goldLine)" opacity="0.6"/>
+
+  <!-- Monogram watermark -->
+  <text x="190" y="495" font-family="Georgia,Times New Roman,serif" font-size="11" font-weight="400"
+        fill="#D4AF37" fill-opacity="0.35" text-anchor="middle" letter-spacing="4">D A R I N  G A T E S</text>
+</svg>
