@@ -1,8 +1,24 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Parallax hero on scroll
+    const heroBg = document.querySelector('.hero-bg');
+    const scrollIndicator = document.querySelector('.scroll-indicator');
+    if (heroBg) {
+        window.addEventListener('scroll', () => {
+            const scrollY = window.scrollY;
+            const vh = window.innerHeight;
+            if (scrollY < vh) {
+                heroBg.style.transform = `scale(1.05) translateY(${scrollY * 0.25}px)`;
+                if (scrollIndicator) {
+                    scrollIndicator.style.opacity = Math.max(0, 1 - scrollY / (vh * 0.25));
+                }
+            }
+        }, { passive: true });
+    }
+
     // Scroll Reveal Animation
     const observerOptions = {
-        threshold: 0.1,
-        rootMargin: "0px 0px -50px 0px"
+        threshold: 0.08,
+        rootMargin: "0px 0px -40px 0px"
     };
 
     const observer = new IntersectionObserver((entries) => {
